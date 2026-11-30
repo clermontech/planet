@@ -33,19 +33,6 @@ Dans ce talk, nous verrons comment améliorer l'expérience développeur autour 
 
 Un talk pragmatique, rempli d'exemples concrets, destiné à tous les développeurs Java qui écrivent des tests... ou qui aimeraient enfin prendre plaisir à le faire.
 
-
-### Elegant Objects : quand nos certitudes OOP ne sont plus si SOLID 🌵
-
-Et si certaines des pratiques que nous considérons aujourd'hui comme des évidences en programmation orientée objet n'étaient finalement que des habitudes ?
-
-Avec ses positions radicales — pas de getters, pas de setters, pas de méthodes statiques, des objets immuables et une encapsulation poussée à l'extrême — Elegant Objects, imaginé par Yegor Bugayenko, ne laisse personne indifférent. On l'adore, on le déteste… mais il oblige à réfléchir.
-
-Dans cette conférence, nous explorerons les principes fondateurs d'Elegant Objects à travers des exemples Java concrets, des démonstrations et des retours d'expérience. Nous verrons comment ces idées remettent en question notre façon de concevoir les objets, pourquoi certaines sont étonnamment pertinentes dans des projets réels, où elles atteignent leurs limites, et ce que l'on peut en retenir même sans adopter le paradigme dans son intégralité.
-
-L'objectif n'est pas de convaincre qu'Elegant Objects est la seule bonne manière de programmer. Il est de repartir avec un regard neuf sur l'encapsulation, les responsabilités des objets, le polymorphisme et, plus largement, sur les choix de conception que nous faisons parfois par habitude plutôt que par conviction.
-
-Que vous soyez curieux, sceptique ou déjà convaincu, vous ne regarderez probablement plus votre code orienté objet de la même manière.
-
 #### Romain Rochegude
 
 En tant qu'ingénieur informatique, j'ai participé à différents projets d'applications Web et mobiles. Ces nombreux projets m'ont permis de découvrir des contextes variés (distribution, industrie, institution ou encore industrie pharmaceutique) et de travailler sur des sujets passionnants (e-commerce, domotique, objets et services connectés). Guidé par un souhait permanent d'amélioration, je cherche toujours à découvrir ou approfondir certains aspects de l'informatique, que ça soit technique ou méthodologique. Certaines de ces recherches m'ont permis de publier des articles et projets via mon compte GitHub. Aujourd'hui, au niveau professionnel, mes aspirations sont les suivantes :
